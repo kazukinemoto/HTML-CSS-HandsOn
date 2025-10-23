@@ -7,23 +7,77 @@
   <meta name="description" content="自己紹介サイトです。" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- CSSファイルの適用 -->
-  
+  <link rel="stylesheet" href="/HTML-CSS-HandsOn/css/styles.css">
 </head>
 
 <body>
   <div class="page-wrapper">
     <!-- ヘッダー -->
-
+    <header class="header">
+      <h1>
+        <img src="/HTML-CSS-HandsOn/img/logo.png" alt="logo" class="header-logo">
+      </h1>
+      <ul>
+        <li>Profile</li>
+        <li>Article</li>
+      </ul>
+    </header>
     <main class="main-content">
+    
       <!-- メインビジュアル -->
+       <section class="section">
+        <div class="main_visual">
+        <img src="/HTML-CSS-HandsOn/img/main_visual.jpg" alt="">
+        </div>
+      </section>
 
       <!-- プロフィール セクション -->
-
+        <section class="section">
+          <h2 class="section-title">Profile</h2>
+          <div class="profile">
+          <img src="/HTML-CSS-HandsOn/img/profile.png" alt="" class="profile-img">
+          <div class="profile-content">
+          <h3>Kazuki Nemotech</h3>
+          <p>出身: 東京都<br>趣味: アプリ開発, 散歩(公園を中心に都内を歩きまわっています)
+<br>技術: Python, Django, JavaScript, React, AWS, GCP
+<br>主な仕事: マネジメント, バックエンド開発</p>
+</div>
+</div>
+        </section>
       <!-- 記事 セクション -->
+<section class="section">
+  <h2 class="section-title">Article</h2>
+  <div class="articles">
+    <div class="article" >
+      <img src="/HTML-CSS-HandsOn/img/article.jpg">
+      <h3>記事のタイトル</h3>
+      <p>こんな記事の内容ですこんな記事の内容ですこんな記事の内容ですこんな記事の内容です</p>
+    </div>
+    <div class="article" >
+      <img src="/HTML-CSS-HandsOn/img/article.jpg">
+      <h3>記事のタイトル</h3>
+      <p>こんな記事の内容ですこんな記事の内容ですこんな記事の内容ですこんな記事の内容です</p>
+    </div>
+    <div class="article" >
+      <img src="/HTML-CSS-HandsOn/img/article.jpg">
+      <h3>記事のタイトル</h3>
+      <p>こんな記事の内容ですこんな記事の内容ですこんな記事の内容ですこんな記事の内容です</p>
+    </div>
+    <div class="article" >
+      <img src="/HTML-CSS-HandsOn/img/article.jpg">
+      <h3>記事のタイトル</h3>
+      <p>こんな記事の内容ですこんな記事の内容ですこんな記事の内容ですこんな記事の内容です</p>
+    </div>
+
+  </div>
+</section>
 
     </main>
 
     <!-- フッター -->
+     <footer class="footer">
+      <p>&copy; 2024 Profile</p>
+    </footer>
 
   </div>
 </body>
